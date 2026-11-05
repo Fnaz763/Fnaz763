@@ -1,4 +1,6 @@
 ## Hi there 👋
+I am Faheem
+I am studying Cyber Security at Leeds Beckett University
 
 <!--
 **Fnaz763/Fnaz763** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
